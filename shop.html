@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Techora - Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="./index.html" class="logo">
+        <span class="logo-icon">T</span>
+        <span class="logo-text">Techora</span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./shop.html" class="active">Shop</a>
+        <a href="./shop.html">Watches</a>
+        <a href="./shop.html">Audio</a>
+        <a href="./shop.html">Checkout</a>
+    </nav>
+
+</header>
+
+<main class="shop-section">
+
+    <div class="shop-wrapper">
+
+        <div class="shop-banner">
+
+            <div class="shop-banner-content">
+                <span>TECHORA COLLECTION</span>
+
+                <h1>Discover Our Products</h1>
+
+                <p>
+                    Explore our latest technology products
+                    and find everything you need.
+                </p>
+            </div>
+
+            <div class="shop-banner-image">
+                <img
+                    src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800"
+                    alt="Technology Products">
+            </div>
+
+        </div>
+
+        <div class="shop-floating-offers">
+
+            <div class="shop-offer-item">
+                <span class="material-symbols-outlined">
+                    local_shipping
+                </span>
+
+                <div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $100</p>
+                </div>
+            </div>
+
+            <div class="shop-offer-item">
+                <span class="material-symbols-outlined">
+                    verified_user
+                </span>
+
+                <div>
+                    <h3>Secure Payment</h3>
+                    <p>Safe and secure checkout</p>
+                </div>
+            </div>
+
+            <div class="shop-offer-item">
+                <span class="material-symbols-outlined">
+                    support_agent
+                </span>
+
+                <div>
+                    <h3>24/7 Support</h3>
+                    <p>We are here to help</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="shop-header">
+
+            <div>
+                <h2>Shop All Products</h2>
+                <p>Find your favorite technology products.</p>
+            </div>
+
+            <div class="shop-search-box">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products...">
+            </div>
+
+        </div>
+
+        <div class="shop-layout">
+
+            <aside class="shop-sidebar">
+
+                <h3>Categories</h3>
+
+                <div class="shop-categories">
+
+                    <button class="shop-category active" data-category="all">
+                        All Products
+                    </button>
+
+                    <button class="shop-category" data-category="watches">
+                        Watches
+                    </button>
+
+                    <button class="shop-category" data-category="audio">
+                        Audio
+                    </button>
+
+                    <button class="shop-category" data-category="phones">
+                        Phones
+                    </button>
+
+                    <button class="shop-category" data-category="accessories">
+                        Accessories
+                    </button>
+
+                </div>
+
+                <div class="shop-price-filter">
+
+                    <h3>Maximum Price</h3>
+
+                    <input
+                        type="range"
+                        id="priceFilter"
+                        min="50"
+                        max="1500"
+                        value="1500">
+
+                    <div class="shop-price-values">
+                        <span>$50</span>
+                        <strong id="priceValue">$1500</strong>
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <div class="shop-products-area">
+
+                <div class="shop-products-toolbar">
+
+                    <p id="productsCount">
+                        Showing 8 products
+                    </p>
+
+                    <select id="sortProducts">
+                        <option value="default">Sort by: Default</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+
+                </div>
+
+                <div class="shop-products-grid" id="productsGrid">
+
+                    <article class="shop-product-card" data-category="watches" data-price="299">
+                        <div class="shop-product-image">
+                            <span class="shop-new-badge">New</span>
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Smart Watch">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Premium Smart Watch</h3>
+                            <div class="shop-rating">★★★★★ <span>(120)</span></div>
+                            <div class="shop-product-price"><strong>$299</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="audio" data-price="149">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Headphones">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Wireless Headphones</h3>
+                            <div class="shop-rating">★★★★★ <span>(98)</span></div>
+                            <div class="shop-product-price"><strong>$149</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="phones" data-price="899">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Smartphone">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Modern Smartphone</h3>
+                            <div class="shop-rating">★★★★★ <span>(85)</span></div>
+                            <div class="shop-product-price"><strong>$899</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="accessories" data-price="79">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600" alt="Accessory">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Smart Accessories</h3>
+                            <div class="shop-rating">★★★★★ <span>(70)</span></div>
+                            <div class="shop-product-price"><strong>$79</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="audio" data-price="199">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600" alt="Earbuds">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Wireless Earbuds</h3>
+                            <div class="shop-rating">★★★★★ <span>(110)</span></div>
+                            <div class="shop-product-price"><strong>$199</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="watches" data-price="399">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600" alt="Classic Watch">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Classic Smart Watch</h3>
+                            <div class="shop-rating">★★★★★ <span>(65)</span></div>
+                            <div class="shop-product-price"><strong>$399</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="phones" data-price="699">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600" alt="Mobile Phone">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Advanced Smartphone</h3>
+                            <div class="shop-rating">★★★★★ <span>(90)</span></div>
+                            <div class="shop-product-price"><strong>$699</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="shop-product-card" data-category="accessories" data-price="59">
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=600" alt="Accessory">
+                        </div>
+
+                        <div class="shop-product-info">
+                            <h3>Tech Desk Accessory</h3>
+                            <div class="shop-rating">★★★★★ <span>(45)</span></div>
+                            <div class="shop-product-price"><strong>$59</strong></div>
+                            <button class="shop-cart-btn">Add to Cart</button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<script>
+
+const cards = [...document.querySelectorAll('.shop-product-card')];
+
+const categoryButtons = document.querySelectorAll('.shop-category');
+
+const searchInput = document.getElementById('searchInput');
+
+const priceFilter = document.getElementById('priceFilter');
+
+const priceValue = document.getElementById('priceValue');
+
+const sortProducts = document.getElementById('sortProducts');
+
+const productsCount = document.getElementById('productsCount');
+
+const productsGrid = document.getElementById('productsGrid');
+
+let selectedCategory = 'all';
+
+function filterProducts() {
+
+    const search = searchInput.value.toLowerCase();
+
+    const maxPrice = Number(priceFilter.value);
+
+    let visibleCards = cards.filter(card => {
+
+        const category = card.dataset.category;
+
+        const price = Number(card.dataset.price);
+
+        const name = card.querySelector('h3').textContent.toLowerCase();
+
+        const categoryMatch =
+            selectedCategory === 'all' || category === selectedCategory;
+
+        const searchMatch = name.includes(search);
+
+        const priceMatch = price <= maxPrice;
+
+        return categoryMatch && searchMatch && priceMatch;
+
+    });
+
+    if (sortProducts.value === 'low') {
+        visibleCards.sort((a, b) =>
+            Number(a.dataset.price) - Number(b.dataset.price)
+        );
+    }
+
+    if (sortProducts.value === 'high') {
+        visibleCards.sort((a, b) =>
+            Number(b.dataset.price) - Number(a.dataset.price)
+        );
+    }
+
+    cards.forEach(card => card.style.display = 'none');
+
+    visibleCards.forEach(card => {
+
+        card.style.display = 'block';
+
+        productsGrid.appendChild(card);
+
+    });
+
+    productsCount.textContent =
+        `Showing ${visibleCards.length} products`;
+
+}
+
+categoryButtons.forEach(button => {
+
+    button.addEventListener('click', () => {
+
+        categoryButtons.forEach(btn =>
+            btn.classList.remove('active')
+        );
+
+        button.classList.add('active');
+
+        selectedCategory = button.dataset.category;
+
+        filterProducts();
+
+    });
+
+});
+
+searchInput.addEventListener('input', filterProducts);
+
+priceFilter.addEventListener('input', () => {
+
+    priceValue.textContent = '$' + priceFilter.value;
+
+    filterProducts();
+
+});
+
+sortProducts.addEventListener('change', filterProducts);
+
+filterProducts();
+
+</script>
+
+</body>
+</html>
